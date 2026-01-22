@@ -8,7 +8,7 @@ WORKDIR /app
 COPY target/ordermanagement-order-service.jar ordermanagement-order-service.jar
 
 # Expose the port your application runs on
-EXPOSE 8082
+EXPOSE 8081
 
 # Run the JAR file
 ENTRYPOINT ["java", "-jar", "ordermanagement-order-service.jar"]
